@@ -1,0 +1,45 @@
+name: Bug report
+description: Something didn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. Please don't paste API keys or private code; a small example is enough.
+  - type: input
+    id: version
+    attributes:
+      label: guided-i18n version
+      description: Extensions view, under the extension's name
+      placeholder: e.g. 0.1.4
+    validations:
+      required: true
+  - type: input
+    id: editor
+    attributes:
+      label: Editor and version
+      placeholder: e.g. VS Code 1.106, Cursor 2.1
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: AI provider
+      options:
+        - Anthropic
+        - OpenAI
+        - DeepSeek
+        - Other OpenAI-compatible
+        - Not relevant
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Small example (optional)
+      description: The component or string involved, and the key or translation you got
+      render: tsx
