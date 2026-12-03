@@ -37,16 +37,10 @@ choose. You review every string and key before anything changes.
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A["Your React files"] --> B["Parse locally<br/>(Babel)"]
-    B -->|"strings + short labels<br/>never whole files"| C["Your AI provider<br/>keys + translations<br/>(one JSON response per batch)"]
-    C --> D{"Checked in code<br/>placeholders, tags,<br/>plural forms, keys"}
-    D -->|"fails: one retry,<br/>then reported"| C
-    D -->|passes| E["Checklist<br/>untick, rename keys,<br/>Preview First"]
-    E -->|Apply| F["Code rewritten (recast)<br/>+ JSON language files"]
-    F -.->|"one Undo<br/>for the whole run"| A
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/how-it-works-dark.png">
+  <img alt="How it works: 1 Parse (your machine), 2 Translate (your AI provider), 3 Check, 4 Review (you decide), 5 Write. Only strings and short labels are sent, never whole files. A failed check gets one retry, then it's reported. One Undo reverts the whole run." src="images/how-it-works-light.png">
+</picture>
 
 ### Under the hood
 
