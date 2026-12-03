@@ -1,5 +1,8 @@
 # guided-i18n
 
+[![Open VSX downloads](https://img.shields.io/open-vsx/dt/BosiTerryLin/guided-i18n?label=Open%20VSX%20downloads)](https://open-vsx.org/extension/BosiTerryLin/guided-i18n)
+[![Open VSX version](https://img.shields.io/open-vsx/v/BosiTerryLin/guided-i18n)](https://open-vsx.org/extension/BosiTerryLin/guided-i18n)
+
 **Internationalize your React app in a few clicks: no prompts, no surprises.**
 
 A VS Code extension that finds the hardcoded text in a React app, moves it into
